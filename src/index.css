@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: #fbf9f6;
+  --color-paper-alt: #f3efe9;
+  --color-ink: #161413;
+  --color-ink-muted: #57514c;
+  --color-ink-subtle: #837b73;
+  --color-terracotta: #9e2a47;
+  --color-terracotta-soft: #f5e8eb;
+  --color-hairline: #e5dfd7;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #fbf9f6;
+    color: #161413;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: #fbf9f6;
+    color: #161413;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #9e2a47;
+    color: #fbf9f6;
+  }
+}
+
+/* Subtle Swiss architectural grid background for editorial sections */
+.editorial-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(229, 223, 215, 0.45) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(229, 223, 215, 0.45) 1px, transparent 1px);
+  background-size: 64px 64px;
+}

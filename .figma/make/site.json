@@ -1,0 +1,10 @@
+{
+  "description": "Explore Ana Beatriz Marques’s portfolio of AI and full-stack projects, experience, and skills, with interactive project details and direct contact links.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
